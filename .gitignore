@@ -1,0 +1,30 @@
+# Build artifacts
+build/
+*.o
+*.ko
+*.mod.c
+*.mod
+*.order
+*.symvers
+
+# Packages
+*.deb
+*.rpm
+*.tar.gz
+*.tar.xz
+*.zip
+
+# Temporary files
+*.tmp
+*.log
+*.swp
+*~
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Keep packages folder but not its contents
+packages/*.deb
+!packages/.gitkeep
